@@ -44,12 +44,13 @@ _**8. Setup User for mobile app only**_
 - To allow mobile app using Rest API, install this plugin for you WordPress: Application Passwords
 --> Go to WordPress Admin Area: Menu > Users > All Users
 --> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
---> Click "Add New"
+--> Input "New Application Password Name": ex: ios
+--> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
 
 **Config**
 - Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var user = "leader"_
-- Edit this line: _var pass = "TVXA Z6KU 83RW Xl4a tDrH OQXm"_
+- Edit this line: _var user = "...."_ . Replace "...." by your WordPress user's name
+- Edit this line: _var pass = "...."_ . Replace "...." by your generated password
 
 
 
