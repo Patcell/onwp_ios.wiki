@@ -3,17 +3,52 @@ OnWP: native iOS app for WordPress
 **Document guide for using OnWP template**
 
 _**1. Change theme color**_
-- Open GlobalConstant.swift file
+- Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var THEMECOLOR = UIColor().hexStringToUIColor(hex: "1cb2e9")_
 - Choose HEX Color
 
 _**2. Edit URL**_
-- Open WebserviceManager.swift file
+- - Go to the app > project > Others > WebserviceManager.swift
 - Edit this line: _var BASEURL = "http://datafy.xyz/"_
 
 _**3. Hide category**_
-- Open GlobalConstant.swift file
+- Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
 - Choose category yon want to hide
+
+_**4. Config Admob banner**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var ADBOTTOMBANNER = "ca-app-pub-2974739507750700/2026082674"_
+
+_**5. Config Admob Native Ads**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
+- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
+
+_**6. Change Navigation Title**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var navigationTitle = "OnWP"_
+
+_**7. Config OneSignal**_
+Follow link to create an iOS APNs Certificate https://support.magplus.com/hc/en-us/articles/203808718-iOS-Creating-a-Push-Notification-Certificate​
+Follow this link to configure one-signal in your app https://documentation.onesignal.com/docs/ios-sdk-setup
+
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
+
+_**8. Setup User for mobile app only**_
+
+- If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
+- To allow mobile app using Rest API, install this plugin for you WordPress: Application Passwords
+--> Go to WordPress Admin Area: Menu > Users > All Users
+--> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
+--> Click "Add New"
+
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var user = "leader"_
+- Edit this line: _var pass = "TVXA Z6KU 83RW Xl4a tDrH OQXm"_
+
+
+
 
 
