@@ -8,7 +8,7 @@ _**1. Change theme color**_
 - Choose HEX Color
 
 _**2. Edit URL**_
-- - Go to the app > project > Others > WebserviceManager.swift
+- Go to the app > project > Others > WebserviceManager.swift
 - Edit this line: _var BASEURL = "http://datafy.xyz/"_
 
 _**3. Hide category**_
@@ -52,7 +52,7 @@ _**8. Setup User for mobile app only**_
 - Edit this line: _var user = "...."_ . Replace "...." by your WordPress user's name
 - Edit this line: _var pass = "...."_ . Replace "...." by your generated password
 
-
+Everything is OK now. You are ready to earn money!!
 
 
 
