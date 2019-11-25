@@ -1,5 +1,6 @@
 OnWP: native iOS app for WordPress
-Document guide for using OnWP template
+
+**Document guide for using OnWP template**
 
 1. Change theme color
 - Open GlobalConstant.swift file
