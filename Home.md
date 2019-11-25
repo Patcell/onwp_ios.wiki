@@ -30,6 +30,7 @@ _**6. Change Navigation Title**_
 - Edit this line: _var navigationTitle = "OnWP"_
 
 _**7. Config OneSignal**_
+
 Follow link to create an iOS APNs Certificate https://support.magplus.com/hc/en-us/articles/203808718-iOS-Creating-a-Push-Notification-Certificate​
 Follow this link to configure one-signal in your app https://documentation.onesignal.com/docs/ios-sdk-setup
 
@@ -38,12 +39,14 @@ Follow this link to configure one-signal in your app https://documentation.onesi
 
 _**8. Setup User for mobile app only**_
 
+**Prepare**
 - If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
 - To allow mobile app using Rest API, install this plugin for you WordPress: Application Passwords
 --> Go to WordPress Admin Area: Menu > Users > All Users
 --> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
 --> Click "Add New"
 
+**Config**
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var user = "leader"_
 - Edit this line: _var pass = "TVXA Z6KU 83RW Xl4a tDrH OQXm"_
