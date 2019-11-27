@@ -39,12 +39,7 @@ _**7. Enable REST API on your WordPress**_
 
 For more info, please check here: https://stackoverflow.com/questions/34670533/wordpress-rest-api-wp-api-404-error
 
-_**6. Change Navigation Title**_
-- Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var navigationTitle = "OnWP"_
-
-
-_**8. Setup User for mobile app only**_
+_**9. Setup User for mobile app only**_
 
 **Prepare**
 - If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
