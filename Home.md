@@ -9,7 +9,7 @@ _**1. Change theme color**_
 
 _**2. Edit URL**_
 - Go to the app > project > Others > WebserviceManager.swift
-- Edit this line: _var BASEURL = "http://datafy.xyz/"_
+- Edit this line: _var BASEURL = "http://datafy.xyz/"_ --> Input your URL
 
 _**3. Hide category**_
 - Go to the app > project > Others > GlobalConstant.swift
