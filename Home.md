@@ -35,6 +35,7 @@ _**7. Enable REST API on your WordPress**_
 - Go to admin, settings, permalinks, choose "Post Name"
 - Click "Save Changes"
 - Browse to http://yoursitename.com/wp-json/wp/v2/posts
+
 --> success. page displays JSON response
 
 For more info, please check here: https://stackoverflow.com/questions/34670533/wordpress-rest-api-wp-api-404-error
@@ -44,9 +45,13 @@ _**9. Setup User for mobile app only**_
 **Prepare**
 - If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
 - To allow mobile app using Rest API, install this plugin for you WordPress: Application Passwords
+
 --> Go to WordPress Admin Area: Menu > Users > All Users
+
 --> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
+
 --> Input "New Application Password Name": ex: ios
+
 --> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
 
 **Config**
@@ -54,7 +59,7 @@ _**9. Setup User for mobile app only**_
 - Edit this line: _var user = "...."_ . Replace "...." by your WordPress user's name
 - Edit this line: _var pass = "...."_ . Replace "...." by your generated password
 
-Everything is OK now. You are ready to earn money!!
+**Everything is OK now. You are ready to earn money!!**
 
 
 
