@@ -62,9 +62,9 @@ _**8. Setup User for mobile app only**_
 - Edit this line: _var pass = "...."_ 
 
 --> Replace "...." by your generated password
-
+--------
 **Everything is OK now. You are ready to earn money!!**
-
+--------
 _**9. Config OneSignal**_
 - Follow link to create an iOS APNs Certificate https://support.magplus.com/hc/en-us/articles/203808718-iOS-Creating-a-Push-Notification-Certificate​
 - Follow this link to configure one-signal in your app https://documentation.onesignal.com/docs/ios-sdk-setup
@@ -73,7 +73,10 @@ _**9. Config OneSignal**_
 
 _**10. Send Notifications**_
 - Login to One Signal
-- Choose
+- Choose your app > Open menu "Messages"
+- Choose "NEW PUSH"
+- Input Title, Message
+- Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
 
 
 
