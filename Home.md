@@ -29,13 +29,20 @@ _**6. Change Navigation Title**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var navigationTitle = "OnWP"_
 
-_**7. Config OneSignal**_
+_**7. Enable REST API on your WordPress**_
 
-Follow link to create an iOS APNs Certificate https://support.magplus.com/hc/en-us/articles/203808718-iOS-Creating-a-Push-Notification-Certificate​
-Follow this link to configure one-signal in your app https://documentation.onesignal.com/docs/ios-sdk-setup
+- If get get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
+- Go to admin, settings, permalinks, choose "Post Name"
+- Click "Save Changes"
+- Browse to http://yoursitename.com/wp-json/wp/v2/posts
+--> success. page displays JSON response
 
+For more info, please check here: https://stackoverflow.com/questions/34670533/wordpress-rest-api-wp-api-404-error
+
+_**6. Change Navigation Title**_
 - Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
+- Edit this line: _var navigationTitle = "OnWP"_
+
 
 _**8. Setup User for mobile app only**_
 
