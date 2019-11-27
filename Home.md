@@ -57,8 +57,10 @@ _**9. Setup User for mobile app only**_
 **Config**
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var user = "...."_ 
+
 --> Replace "...." by your WordPress user's name
 - Edit this line: _var pass = "...."_ 
+
 --> Replace "...." by your generated password
 
 **Everything is OK now. You are ready to earn money!!**
