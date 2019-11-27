@@ -31,7 +31,7 @@ _**6. Change Navigation Title**_
 
 _**7. Enable REST API on your WordPress**_
 
-- If get get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
+- If get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
 - Go to admin, settings, permalinks, choose "Post Name"
 - Click "Save Changes"
 - Browse to http://yoursitename.com/wp-json/wp/v2/posts
