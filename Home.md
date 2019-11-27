@@ -1,4 +1,4 @@
-OnWP: native iOS app for WordPress
+**OnWP: native iOS app for WordPress**
 
 **Document guide for using OnWP template**
 
