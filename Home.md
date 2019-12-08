@@ -14,7 +14,7 @@ _**2. Edit URL**_
 _**3. Hide category**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
-- Choose category yon want to hide
+- Choose category you want to hide
 
 _**4. Config Admob banner**_
 - Go to the app > project > Others > GlobalConstant.swift
