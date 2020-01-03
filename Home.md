@@ -22,7 +22,7 @@ _**4. Config Admob banner**_
 
 _**5. Config Admob Native Ads**_
 - Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
+- Edit this line: _var ADNATIVE = "ca-app-pub-2974739507750700/3422924822"_
 - Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
 
 _**6. Change Navigation Title**_
