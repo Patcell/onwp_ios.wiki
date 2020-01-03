@@ -65,6 +65,7 @@ _**8. Setup User for mobile app only**_
 _**9. Config OneSignal**_
 - Follow link to create an iOS APNs Certificate https://support.magplus.com/hc/en-us/articles/203808718-iOS-Creating-a-Push-Notification-Certificate​
 - Follow this link to configure one-signal in your app https://documentation.onesignal.com/docs/ios-sdk-setup
+- You can using this tool to setup automatically: https://onesignal.com/provisionator
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
 
