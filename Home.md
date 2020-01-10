@@ -83,9 +83,9 @@ _**11. Add Icons**_
 _**12. Add URL to Left Menu**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
-+ name: menu name
-+ url: link
-+ position: menu position on Left Menu
+*  name: menu name
+*  url: link
+*  position: menu position on Left Menu
 
 If you don't want to add any url to menu
 - Go to the app > project > Others > GlobalConstant.swift
@@ -95,8 +95,8 @@ If you don't want to add any url to menu
 _**13. Choose icons image for menu items**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
-+ linkImage: name of image in Assets.xcassets folder
-+ name: menu name
+* linkImage: name of image in Assets.xcassets folder
+* name: menu name
 
 If you want to use default icon for menu items
 - Go to the app > project > Others > GlobalConstant.swift
