@@ -97,8 +97,10 @@ If you don't want to add any url to menu
 _**13. Choose icons image for menu items**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
-* linkImage: name of image in Assets.xcassets folder
-* name: menu name
+
+Where is
+- linkImage: name of image in Assets.xcassets folder
+- name: menu name
 
 If you want to use default icon for menu items
 - Go to the app > project > Others > GlobalConstant.swift
