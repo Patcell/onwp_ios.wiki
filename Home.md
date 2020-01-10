@@ -76,10 +76,29 @@ _**10. Send Notifications**_
 - Input Title, Message
 - Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
 
-_**10. Add Icons**_
+_**11. Add Icons**_
 - Open Assets.xcassets in XCode
 - Drag & from icon file from Finder to it
 
+_**12. Add URL to Left Menu**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
++ name: menu name
++ url: link
++ position: menu position on Left Menu
 
+If you don't want to add any url to menu
+- Go to the app > project > Others > GlobalConstant.swift
+- Comment out line 37 _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
+- Remove comment at line 34: _var listMenuAdd = [] as [NewsNameData]_
 
+_**13. Choose icons image for menu items**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
++ linkImage: name of image in Assets.xcassets folder
++ name: menu name
 
+If you want to use default icon for menu items
+- Go to the app > project > Others > GlobalConstant.swift
+- Comment out line 43 _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
+- Remove comment at line 40: _var listIcon = [] as [ModelImage]_
