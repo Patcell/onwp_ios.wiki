@@ -83,6 +83,8 @@ _**11. Add Icons**_
 _**12. Add URL to Left Menu**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
+
+Where is
 -- name: menu name
 -- url: link
 -- position: menu position on Left Menu
