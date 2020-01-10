@@ -106,3 +106,7 @@ If you want to use default icon for menu items
 - Go to the app > project > Others > GlobalConstant.swift
 - Comment out line 43: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
 - Remove comment at line 40: _var listIcon = [] as [ModelImage]_
+
+_**14. Show WebView in App**_
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var isShowWebViewInApp = false_
