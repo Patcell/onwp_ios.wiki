@@ -89,7 +89,7 @@ _**12. Add URL to Left Menu**_
 
 If you don't want to add any url to menu
 - Go to the app > project > Others > GlobalConstant.swift
-- Comment out line 37 _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
+- Comment out line 37: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
 - Remove comment at line 34: _var listMenuAdd = [] as [NewsNameData]_
 
 _**13. Choose icons image for menu items**_
@@ -100,5 +100,5 @@ _**13. Choose icons image for menu items**_
 
 If you want to use default icon for menu items
 - Go to the app > project > Others > GlobalConstant.swift
-- Comment out line 43 _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
+- Comment out line 43: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
 - Remove comment at line 40: _var listIcon = [] as [ModelImage]_
