@@ -76,7 +76,7 @@ _**10. Send Notifications**_
 - Input Title, Message
 - Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
 
-------- Next Release ------- 
+**------- Next Release -------**
 
 _**11. Add Icons**_
 - Open Assets.xcassets in XCode
