@@ -70,7 +70,8 @@ _**9. Config OneSignal**_
 - Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
 
 _**9.1 If you already have OneSignal**_
-- Update your App Bundle ID as this image:
+- Update your App Bundle ID as this image: 
+![](https://github.com/Patcell/onwp_ios/blob/master/BundleID_OneSignal.png)
 - Get file GoogleService-Info.plist from Firebase --> Go to OnWP folder, replace your file
 
 _**10. Send Notifications**_
