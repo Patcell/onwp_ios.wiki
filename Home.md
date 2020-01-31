@@ -69,6 +69,10 @@ _**9. Config OneSignal**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
 
+_**9.1 If you already have OneSignal**_
+- Update your App Bundle ID as this image:
+- Get file GoogleService-Info.plist from Firebase --> Go to OnWP folder, replace your file
+
 _**10. Send Notifications**_
 - Login to One Signal
 - Choose your app > Open menu "Messages"
