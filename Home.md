@@ -81,13 +81,13 @@ _**10. Send Notifications**_
 - Input Title, Message
 - Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
 
-_**11. Add Icons**_
+_**11. Add Icons to use in Left Menu**_
 - Open Assets.xcassets in XCode
-- Drag & from icon file from Finder to it
+- Drag & from icon files from Finder to it
 
 _**12. Choose icons image for menu items**_
 - Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
+- Edit this line: _var listIcon = [ModelImage(linkImage: "headphones",name: "Entertainment"), ModelImage(linkImage: "computer",name: "Technology"), ModelImage(linkImage: "running",name: "Sports")]_
 
 Where is
 - linkImage: name of image in Assets.xcassets folder
