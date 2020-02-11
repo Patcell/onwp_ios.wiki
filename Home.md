@@ -1,4 +1,4 @@
-**OnWP: native iOS app for WordPress**
+**OnWP: native iOS app for WordPress - https://patcell.com/**
 
 **Document guide for using OnWP template**
 
