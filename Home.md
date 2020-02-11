@@ -120,7 +120,7 @@ _**15 Update default image for every post**_
 **Next Release**
 --------
 
-_**13. Add URL to Left Menu**_
+_**1. Add URL to Left Menu**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
 
@@ -135,6 +135,6 @@ If you don't want to add any url to menu
 - Remove comment at line 34: _var listMenuAdd = [] as [NewsNameData]_
 
 
-_**14. Show WebView in App**_
+_**2. Show WebView in App**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var isShowWebViewInApp = false_
