@@ -13,7 +13,12 @@ _**1.1 Change Application Logo**_
 - Drag logo file and choose options (iPhone, iPad, Android)
 - Click to generate and get a zip file AppIcons.zip
 - Extract zip file
-- Replace folder AppIcon.appiconset: OnWP --> Assets.xcassets --> AppIcon.appiconset 
+- Replace folder AppIcon.appiconset: OnWP > Assets.xcassets > AppIcon.appiconset 
+
+_**1.2 Update Application Logo to Menu**_
+- Create a 3 png logo files with size: 512x512, 340x340, 170x170
+- Go to folder AppIcon.appiconset: OnWP > Assets.xcassets > Icon > 512_trans.imageset
+- Replace these logo
 
 _**2. Edit URL**_
 - Go to the app > project > Others > WebserviceManager.swift
