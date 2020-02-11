@@ -98,7 +98,7 @@ If you want to use default icon for menu items
 - Comment out line 43: _var listIcon = [ModelImage(linkImage: "icon_search",name: "Music"), ModelImage(linkImage: "icon_googleplus",name: "Google"), ModelImage(linkImage: "icon_twitter",name: "Mobile")]_
 - Remove comment at line 40: _var listIcon = [] as [ModelImage]_
 
-_**13 Change Application Logo**_
+_**13. Change Application Logo**_
 - Create a logo: png file with size: 1024x1024
 - Go to this link: https://appicon.co/
 - Drag logo file and choose options (iPhone, iPad, Android)
@@ -106,12 +106,12 @@ _**13 Change Application Logo**_
 - Extract zip file
 - Replace folder AppIcon.appiconset: OnWP > Assets.xcassets > AppIcon.appiconset 
 
-_**14 Update Application Logo to Menu**_
+_**14. Update Application Logo to Menu**_
 - Create a 3 png logo files with size: 512x512, 340x340, 170x170
 - Go to folder AppIcon.appiconset: OnWP > Assets.xcassets > Icon > 512_trans.imageset
 - Replace these logo
 
-_**15 Update default image for every post**_
+_**15. Update default image for every post**_
 - Create a 3 png files with size: 441x225
 - Go to folder AppIcon.appiconset: OnWP > Assets.xcassets > Image > default.imageset
 - Replace these files
