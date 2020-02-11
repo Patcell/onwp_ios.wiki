@@ -7,6 +7,14 @@ _**1. Change theme color**_
 - Edit this line: _var THEMECOLOR = UIColor().hexStringToUIColor(hex: "1cb2e9")_
 - Choose HEX Color
 
+_**1.1 Change Application Logo**_
+- Create a logo: png file with size: 1024x1024
+- Go to this link: https://appicon.co/
+- Drag logo file and choose options (iPhone, iPad, Android)
+- Click to generate and get a zip file AppIcons.zip
+- Extract zip file
+- Replace folder AppIcon.appiconset: OnWP --> Assets.xcassets --> AppIcon.appiconset 
+
 _**2. Edit URL**_
 - Go to the app > project > Others > WebserviceManager.swift
 - Edit this line: _var BASEURL = "http://datafy.xyz/"_ --> Input your URL
