@@ -116,6 +116,13 @@ _**15. Update default image for every post**_
 - Go to folder AppIcon.appiconset: OnWP > Assets.xcassets > Image > default.imageset
 - Replace these files
 
+_**16. Update Splash screen**_
+- Create a 3 png files with size: 300x300
+- Go to folder AppIcon.appiconset: OnWP > Assets.xcassets > Icon > app_ico.imageset
+- Replace these files
+
+_Note: Before Run or Build app on XCode, please Clean Build Folder: Go to menu Product > Clean Build Folder_  
+
 --------
 **Next Release**
 --------
