@@ -2,6 +2,11 @@
 
 **Document guide for using OnWP template**
 
+_**Prepare**_
+- Update the latest XCode 
+- Extract downloaded file
+- Open OnWP.xcworkspace (_do not open OnWP.xcodeproj_) 
+
 _**1. Change theme color**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var THEMECOLOR = UIColor().hexStringToUIColor(hex: "1cb2e9")_
