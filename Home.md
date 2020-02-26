@@ -7,6 +7,10 @@ _**Prepare**_
 - Extract downloaded file
 - Open OnWP.xcworkspace (_do not open OnWP.xcodeproj_) 
 
+--------
+**Following these steps to make your own app**
+--------
+
 _**1. Change theme color**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var THEMECOLOR = UIColor().hexStringToUIColor(hex: "1cb2e9")_
