@@ -132,6 +132,17 @@ _**16. Update Splash screen**_
 
 _Note: Before Run or Build app on XCode, please Clean Build Folder: Go to menu Product > Clean Build Folder_  
 
+
+--------
+**Localize the app**
+--------
+
+_**1. Change Settings screen**_
+- Search "Settings" in XCode
+- Select "Settings" item in Main.storyboard
+- Edit text of the items on design Screen
+![](https://github.com/Patcell/onwp_ios/blob/master/settings_screen.png)
+
 --------
 **Next Release**
 --------
