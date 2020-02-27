@@ -92,7 +92,7 @@ _**10. Send Notifications**_
 
 _**11. Add Icons to use in Left Menu**_
 - Open Assets.xcassets in XCode
-- Drag & from icon files from Finder to it
+- Drag & drop icon files from Finder to it
 
 _**12. Choose icons image for menu items**_
 - Go to the app > project > Others > GlobalConstant.swift
