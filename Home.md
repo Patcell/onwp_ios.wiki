@@ -147,7 +147,7 @@ _**2. Change menu text**_
 - Open HomeVC.swift
 - Edit this line: _self.listCategory.insert(NewsNameData(id:0, name: "Home", parent: 0, isSelect: false, subCat: "", slug: "Home", isHaveSub: false), at: 0)_
             _self.listCategoryParent.insert(NewsNameData(id:0, name: "Home", parent: 0, isSelect: false, subCat: "", slug: "Home", isHaveSub: false), at: 0)_
---> change "Home" to the text you want
+--> change _name: "Home"_ to _name: "My Text"_ 
 
 --------
 **Next Release**
