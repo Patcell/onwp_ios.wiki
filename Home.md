@@ -32,7 +32,8 @@ _**4. Config Admob banner**_
 _**5. Config Admob Native Ads**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var ADNATIVE = "ca-app-pub-2974739507750700/3422924822"_
-- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
+- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5_ 
+- Change number 5 to x: The app will show native ads after x posts
 
 _**6. Change Navigation Title**_
 - Go to the app > project > Others > GlobalConstant.swift
