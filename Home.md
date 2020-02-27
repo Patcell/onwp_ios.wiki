@@ -158,6 +158,8 @@ _**2. Change Settings menu text**_
 - Edit this line: _} else if(listCategotyParent[section].name == "Settings"){_
             _let disController = self.storyboard?.instantiateViewController(withIdentifier:_
 - Change "Settings" to the text you want 
+
+- Open MenuNewViewController.swift
 - Edit this line: _} else if(listCategotyParent[section].name == "Test Settings"){_
             _sectionHeader.imgHome.image = UIImage(named: "icon_settings")_
 - Change "Settings" to the text you want 
