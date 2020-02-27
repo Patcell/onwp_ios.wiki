@@ -181,7 +181,8 @@ You can use 1 of 2 below methods. Recommend to using method 1.
 **Method 2**
 **Open Open NewsVC.swift**
 - Go to function: _func tableView(_ tableView: UITableView, heightForFooterInSection section: Int)_
-- Update this line: _return 140_ t0 _return 0.001_ 
+- Update this line: _return 140_
+- Change to this: _return 0.001_ 
 
 **Open Open NewsVC.swift**
 - Go to function: _func tableView(_ tableView: UITableView, viewForFooterInSection section: Int) -> UIView?_
