@@ -150,19 +150,19 @@ _**2. Change Home menu text**_
 - Change _name: "Home"_ to _name: "My Text"_ 
 
 _**2. Change Settings menu text**_
-- Open HomeVC.swift
--> Edit this line: _self.listCategoryParent.insert(NewsNameData(id:0, name: "Settings", parent: 0, isSelect: false, subCat: "", slug: "Settings", isHaveSub: false), at: self.listCategoryParent.count)_
--> Change "Settings" to the text you want 
+**Open HomeVC.swift**
+- Edit this line: _self.listCategoryParent.insert(NewsNameData(id:0, name: "Settings", parent: 0, isSelect: false, subCat: "", slug: "Settings", isHaveSub: false), at: self.listCategoryParent.count)_
+- Change "Settings" to the text you want 
 
-- Open MenuNewViewController.swift
--> Edit this line: _} else if(listCategotyParent[section].name == "Settings"){_
+**Open MenuNewViewController.swift**
+- Edit this line: _} else if(listCategotyParent[section].name == "Settings"){_
             _let disController = self.storyboard?.instantiateViewController(withIdentifier:_
--> Change "Settings" to the text you want 
+- Change "Settings" to the text you want 
 
-- Open MenuNewViewController.swift
--> Edit this line: _} else if(listCategotyParent[section].name == "Test Settings"){_
+**Open MenuNewViewController.swift**
+- Edit this line: _} else if(listCategotyParent[section].name == "Test Settings"){_
             _sectionHeader.imgHome.image = UIImage(named: "icon_settings")_
--> Change "Settings" to the text you want 
+- Change "Settings" to the text you want 
 
 --------
 **Next Release**
