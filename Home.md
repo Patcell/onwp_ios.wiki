@@ -174,11 +174,13 @@ _**1. Completely remove Native Ads**_
 You can use 1 of 2 below methods. Recommend to using method 1.
 
 **Method 1**
+--------
 - Open GlobalConstant.swift
 - Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
 - Change the number to 500 like this: _var NUMBER_NEWS_SHOW_ADS = 500"_
  
 **Method 2**
+--------
 **Open Open NewsVC.swift**
 - Go to function: _func tableView(_ tableView: UITableView, heightForFooterInSection section: Int)_
 - Update this line: _return 140_
