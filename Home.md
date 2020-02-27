@@ -143,6 +143,12 @@ _**1. Change Settings screen**_
 - Edit text of the items on design Screen
 ![](https://github.com/Patcell/onwp_ios/blob/master/settings_screen.png)
 
+_**2. Change menu text**_
+- Open HomeVC.swift
+- Edit this line: _self.listCategory.insert(NewsNameData(id:0, name: "Home", parent: 0, isSelect: false, subCat: "", slug: "Home", isHaveSub: false), at: 0)_
+            _self.listCategoryParent.insert(NewsNameData(id:0, name: "Home", parent: 0, isSelect: false, subCat: "", slug: "Home", isHaveSub: false), at: 0)_
+--> change "Home" to the text you want
+
 --------
 **Next Release**
 --------
