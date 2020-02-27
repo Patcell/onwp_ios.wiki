@@ -4,14 +4,20 @@
 
 _**Prepare**_
 - Update the latest XCode 
+- Create App & Bundle Id at AppstoreConnect: https://appstoreconnect.apple.com 
 - Extract the downloaded file
 - Open OnWP.xcworkspace (_do not open OnWP.xcodeproj_) 
 
 --------
 **Following these steps to make your own app**
 --------
+_**1. Application Settings**_
 
-_**1. Change theme color**_
+_**1.1. Change app's Bundle ID**_
+- Update your Bundle Id like this
+![](https://github.com/Patcell/onwp_ios/blob/master/app_bundle_id.png)
+
+_**1.2. Change theme color**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var THEMECOLOR = UIColor().hexStringToUIColor(hex: "1cb2e9")_
 - Choose HEX Color
