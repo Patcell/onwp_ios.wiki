@@ -180,12 +180,12 @@ You can use 1 of 2 below methods. Recommend to using method 1.
  
 **Method 2**
 
-**Open Open NewsVC.swift**
+_**Open Open NewsVC.swift**_
 - Go to function: _func tableView(_ tableView: UITableView, heightForFooterInSection section: Int)_
 - Update this line: _return 140_
 - Change to this: _return 0.001_ 
 
-**Open Open NewsVC.swift**
+_**Open Open NewsVC.swift**_
 - Go to function: _func tableView(_ tableView: UITableView, viewForFooterInSection section: Int) -> UIView?_
 - Delete all code on this function
 - Add this code: _return nil_
