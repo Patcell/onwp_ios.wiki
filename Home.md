@@ -171,7 +171,7 @@ _**3. Change Settings menu text**_
 
 _**1. Completely remove Native Ads**_
 
-You can use 1 of 2 below methods. Recommend to using method 1.
+You can use 1 of 2 below methods. _**Recommend to using method 1.**_
 
 **Method 1**
 - Open GlobalConstant.swift
