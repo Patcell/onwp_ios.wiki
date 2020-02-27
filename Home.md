@@ -4,7 +4,7 @@
 
 _**Prepare**_
 - Update the latest XCode 
-- Extract downloaded file
+- Extract the downloaded file
 - Open OnWP.xcworkspace (_do not open OnWP.xcodeproj_) 
 
 --------
