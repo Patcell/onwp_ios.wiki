@@ -149,7 +149,7 @@ _**2. Change Home menu text**_
             _self.listCategoryParent.insert(NewsNameData(id:0, name: "Home", parent: 0, isSelect: false, subCat: "", slug: "Home", isHaveSub: false), at: 0)_
 - Change _name: "Home"_ to _name: "My Text"_ 
 
-_**2. Change Settings menu text**_
+_**3. Change Settings menu text**_
 
 **Open HomeVC.swift**
 - Edit this line: _self.listCategoryParent.insert(NewsNameData(id:0, name: "Settings", parent: 0, isSelect: false, subCat: "", slug: "Settings", isHaveSub: false), at: self.listCategoryParent.count)_
@@ -164,6 +164,29 @@ _**2. Change Settings menu text**_
 - Edit this line: _} else if(listCategotyParent[section].name == "Test Settings"){_
             _sectionHeader.imgHome.image = UIImage(named: "icon_settings")_
 - Change "Settings" to the text you want 
+
+--------
+**Other customizations**
+--------
+
+_**1. Completely remove Native Ads**_
+
+You can use 1 of 2 below methods. Recommend to using method 1.
+
+**Method 1**
+- Open GlobalConstant.swift
+- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
+- Change the number to 500 like this _var NUMBER_NEWS_SHOW_ADS = 500"_
+ 
+**Method 2**
+**Open Open NewsVC.swift**
+- Go to function: _func tableView(_ tableView: UITableView, heightForFooterInSection section: Int)_
+- Update this line: _return 140_ t0 _return 0.001_ 
+
+**Open Open NewsVC.swift**
+- Go to function: _func tableView(_ tableView: UITableView, viewForFooterInSection section: Int) -> UIView?_
+- Delete all code on this function
+- Add this code: _return nil_
 
 --------
 **Next Release**
