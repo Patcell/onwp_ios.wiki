@@ -165,6 +165,11 @@ _**3. Change Settings menu text**_
             _sectionHeader.imgHome.image = UIImage(named: "icon_settings")_
 - Change "Settings" to the text you want 
 
+_**4. Change "About Us" screen**_
+- Open SettingsVC.swift
+- Edit this line: _AboutUsVC.viewTitle = "About Us"_
+- Change "About Us" to the text you want
+
 --------
 **Other customizations**
 --------
