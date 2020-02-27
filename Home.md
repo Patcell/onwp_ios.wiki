@@ -55,6 +55,7 @@ _**8. Setup User for mobile app only**_
 **Prepare**
 - If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
 - To allow mobile app using Rest API, install this plugin for your WordPress: Application Passwords
+![](https://github.com/Patcell/multi-sync/raw/master/App.png)
 
 --> Go to WordPress Admin Area: Menu > Users > All Users
 
