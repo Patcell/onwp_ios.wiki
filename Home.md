@@ -180,7 +180,7 @@ _**4. Change "About Us" screen**_
 
 _**5. Change "About Us" URL**_
 - Open SettingsVC.swift
-- Edit this line: _let url = URL (string: "https://datafy.vn/")_
+- Edit this line: _let url = URL (string: "https://patcell.com/")_
 - Change URL as you want
 - Note: If you change title "About Us", you need to change this line also: _if viewTitle == "About Us" {_
 
