@@ -223,7 +223,7 @@ If you don't want to add any url to menu
 - Comment out line 37: _var listMenuAdd = [NewsNameData(name: "Google", linkUrl: "http://www.google.com",position: 2), NewsNameData(name: "Youtube", linkUrl: "https://www.youtube.com",position: 4)]_
 - Remove comment at line 34: _var listMenuAdd = [] as [NewsNameData]_
 
-_**2. Force RLT, no need changing device language**_
+_**3. Force RLT, no need changing device language**_
 - Go to the app > project > Others > GlobalConstant.swift
 - Edit this line: _var FORCE_RTL = false_
 - Change from "false" to "true"
